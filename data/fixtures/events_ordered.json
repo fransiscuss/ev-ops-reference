@@ -1,0 +1,1478 @@
+[
+ {
+  "event_id": "CHG-01-1-0001",
+  "dedupe_key": "d0ed62d175a5e83fc195f6c2442b342c221ce936",
+  "occurred_at": "2026-03-02T22:05:00Z",
+  "ingested_at": "2026-03-02T22:05:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 1,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0002",
+  "dedupe_key": "cd80ac1c57d63e110f798a14ed10ca04d5485d35",
+  "occurred_at": "2026-03-02T22:05:40Z",
+  "ingested_at": "2026-03-02T22:05:42Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 2,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0003",
+  "dedupe_key": "c78f9fe328f6158efb367b8428a9ea9b4d6e9c1a",
+  "occurred_at": "2026-03-02T22:05:55Z",
+  "ingested_at": "2026-03-02T22:05:57Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 3,
+  "transaction_id": 9001,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "meterStart": 1770
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0004",
+  "dedupe_key": "056d022c347436e68b643c04da28c560b77d6046",
+  "occurred_at": "2026-03-02T22:10:00Z",
+  "ingested_at": "2026-03-02T22:10:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 4,
+  "transaction_id": 9001,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 5970,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0005",
+  "dedupe_key": "78b198cdf59cc0e4f81009c939ca096068e48ce2",
+  "occurred_at": "2026-03-02T22:20:00Z",
+  "ingested_at": "2026-03-02T22:20:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 5,
+  "transaction_id": 9001,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14570,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0006",
+  "dedupe_key": "37bc571ddf83b4e71f8311f517e40046ea9dbce0",
+  "occurred_at": "2026-03-02T22:40:00Z",
+  "ingested_at": "2026-03-02T22:40:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 6,
+  "transaction_id": 9001,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23170,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0007",
+  "dedupe_key": "c3613b3141655907b9d244d7a06601d10cbebc97",
+  "occurred_at": "2026-03-02T22:41:00Z",
+  "ingested_at": "2026-03-02T22:41:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 7,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0011",
+  "dedupe_key": "4dc64d61a8bac5193e0738d9b950ea45d07be31e",
+  "occurred_at": "2026-03-02T22:52:00Z",
+  "ingested_at": "2026-03-02T22:52:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 11,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0012",
+  "dedupe_key": "989565848be3570e4c2c473508029216d30a6c07",
+  "occurred_at": "2026-03-02T22:52:41Z",
+  "ingested_at": "2026-03-02T22:52:44Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 12,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:03",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0013",
+  "dedupe_key": "4137e676d647fd3b8ce027c0c0898f109d8123b2",
+  "occurred_at": "2026-03-02T22:52:55Z",
+  "ingested_at": "2026-03-02T22:52:58Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 13,
+  "transaction_id": 9002,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:03",
+  "payload": {
+   "meterStart": 1780
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0014",
+  "dedupe_key": "7c88dd80886126394d90decec133ab5c08cfefb8",
+  "occurred_at": "2026-03-02T22:57:00Z",
+  "ingested_at": "2026-03-02T22:57:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 14,
+  "transaction_id": 9002,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 5980,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0015",
+  "dedupe_key": "30c9166d03ff0c53c51ba066e7ee18ef34b45368",
+  "occurred_at": "2026-03-02T23:07:00Z",
+  "ingested_at": "2026-03-02T23:07:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 15,
+  "transaction_id": 9002,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14580,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0016",
+  "dedupe_key": "704b6a1b47fd21db986063dae547706f273ddfe2",
+  "occurred_at": "2026-03-02T23:27:00Z",
+  "ingested_at": "2026-03-02T23:27:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 16,
+  "transaction_id": 9002,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23180,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-01-1-0017",
+  "dedupe_key": "ddff4638aafe24c246f3586117ae3264d154aa29",
+  "occurred_at": "2026-03-02T23:28:00Z",
+  "ingested_at": "2026-03-02T23:28:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 1,
+  "seq": 17,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0001",
+  "dedupe_key": "065b23ad61ff7b7c40ea6bff092207d20e8a2d24",
+  "occurred_at": "2026-03-02T22:05:41Z",
+  "ingested_at": "2026-03-02T22:05:45Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 1,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0002",
+  "dedupe_key": "10eb35228f1ad6c4866854c7c4069f6d5fc66885",
+  "occurred_at": "2026-03-02T22:06:23Z",
+  "ingested_at": "2026-03-02T22:06:27Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 2,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0003",
+  "dedupe_key": "ceacd6a4638d4d3e3a871ba9177dda4dd6cdef38",
+  "occurred_at": "2026-03-02T22:06:36Z",
+  "ingested_at": "2026-03-02T22:06:40Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 3,
+  "transaction_id": 9003,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "meterStart": 1790
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0004",
+  "dedupe_key": "e17dec62e0e9ce46f65e9d60b6fbfdff14428942",
+  "occurred_at": "2026-03-02T22:10:41Z",
+  "ingested_at": "2026-03-02T22:10:45Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 4,
+  "transaction_id": 9003,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 5990,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0005",
+  "dedupe_key": "86412c64704e1eccc6196286344fce44e41783a9",
+  "occurred_at": "2026-03-02T22:20:41Z",
+  "ingested_at": "2026-03-02T22:20:45Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 5,
+  "transaction_id": 9003,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14590,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0006",
+  "dedupe_key": "64f820d6bc6c6d376faa63b04325673c624a5893",
+  "occurred_at": "2026-03-02T22:40:41Z",
+  "ingested_at": "2026-03-02T22:40:45Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 6,
+  "transaction_id": 9003,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23190,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0007",
+  "dedupe_key": "3db1cf0f7bcbcee22165848ef714347744004a93",
+  "occurred_at": "2026-03-02T22:41:41Z",
+  "ingested_at": "2026-03-02T22:41:45Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 7,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0011",
+  "dedupe_key": "350181ec4c9ae48db9074e6e561ccb921558f095",
+  "occurred_at": "2026-03-02T22:57:00Z",
+  "ingested_at": "2026-03-02T22:57:05Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 11,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0012",
+  "dedupe_key": "f229cbc880025b2f486a466bacae7b588764101e",
+  "occurred_at": "2026-03-02T22:57:43Z",
+  "ingested_at": "2026-03-02T22:57:48Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 12,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0013",
+  "dedupe_key": "925bf0d0918107ed4630e898bf254a3a996d71f1",
+  "occurred_at": "2026-03-02T22:57:55Z",
+  "ingested_at": "2026-03-02T22:58:00Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 13,
+  "transaction_id": 9004,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "meterStart": 1800
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0014",
+  "dedupe_key": "68b9d41c9753751915a65fee3dd97dfd7a49b7d5",
+  "occurred_at": "2026-03-02T23:02:00Z",
+  "ingested_at": "2026-03-02T23:02:05Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 14,
+  "transaction_id": 9004,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6000,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0015",
+  "dedupe_key": "f07033bb305334bce7b481ea6f64a4962692673c",
+  "occurred_at": "2026-03-02T23:12:00Z",
+  "ingested_at": "2026-03-02T23:12:05Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 15,
+  "transaction_id": 9004,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14600,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0016",
+  "dedupe_key": "fbfde3921a3e5475aaf8bff86f133fa96740b916",
+  "occurred_at": "2026-03-02T23:32:00Z",
+  "ingested_at": "2026-03-02T23:32:05Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 16,
+  "transaction_id": 9004,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23200,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-01-2-0017",
+  "dedupe_key": "c3d60559c9eb8e106fe2831edc6234eba44a77fc",
+  "occurred_at": "2026-03-02T23:33:00Z",
+  "ingested_at": "2026-03-02T23:33:05Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-01",
+  "connector_id": 2,
+  "seq": 17,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0001",
+  "dedupe_key": "61838ce6ae5f9faaef9aa24fd77c5697f1223725",
+  "occurred_at": "2026-03-03T00:05:00Z",
+  "ingested_at": "2026-03-03T00:05:01Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 1,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0002",
+  "dedupe_key": "d8df9677a8f8a1a58d84e698c289e81feaaa3f84",
+  "occurred_at": "2026-03-03T00:05:39Z",
+  "ingested_at": "2026-03-03T00:05:40Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 2,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:03",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0003",
+  "dedupe_key": "be717a0ef9bf228b958a08aa9bf005f30fdcf587",
+  "occurred_at": "2026-03-03T00:05:55Z",
+  "ingested_at": "2026-03-03T00:05:56Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 3,
+  "transaction_id": 9005,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:03",
+  "payload": {
+   "meterStart": 1810
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0004",
+  "dedupe_key": "f9d659e5c00436723363f07907f42bdc87e8a930",
+  "occurred_at": "2026-03-03T00:10:00Z",
+  "ingested_at": "2026-03-03T00:10:01Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 4,
+  "transaction_id": 9005,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6010,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0005",
+  "dedupe_key": "3f7a6324e043db8f4a82bafb699b253651644c20",
+  "occurred_at": "2026-03-03T00:20:00Z",
+  "ingested_at": "2026-03-03T00:20:01Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 5,
+  "transaction_id": 9005,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14610,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0006",
+  "dedupe_key": "f4b11e8f192183811dd87f436408760f2b591e5f",
+  "occurred_at": "2026-03-03T00:40:00Z",
+  "ingested_at": "2026-03-03T00:40:01Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 6,
+  "transaction_id": 9005,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23210,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0007",
+  "dedupe_key": "bcdf89011bb1791ae2329b676fab226676a9acca",
+  "occurred_at": "2026-03-03T00:41:00Z",
+  "ingested_at": "2026-03-03T00:41:01Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 7,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0011",
+  "dedupe_key": "b758ef0acf3d2a482e16d21331e5e7d52b9f698c",
+  "occurred_at": "2026-03-03T00:52:00Z",
+  "ingested_at": "2026-03-03T00:52:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 11,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0012",
+  "dedupe_key": "af82cb2e9a203b5c863f0e7541cefa67d7f0acd6",
+  "occurred_at": "2026-03-03T00:52:40Z",
+  "ingested_at": "2026-03-03T00:52:42Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 12,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0013",
+  "dedupe_key": "47e964d00ef710e1da6251e50f5f1765a0d8e067",
+  "occurred_at": "2026-03-03T00:52:55Z",
+  "ingested_at": "2026-03-03T00:52:57Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 13,
+  "transaction_id": 9006,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "meterStart": 1820
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0014",
+  "dedupe_key": "3cc950481f899aa9e7265f2b9301155804309643",
+  "occurred_at": "2026-03-03T00:57:00Z",
+  "ingested_at": "2026-03-03T00:57:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 14,
+  "transaction_id": 9006,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6020,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0015",
+  "dedupe_key": "d17d1fcceae0c411adc9dcbc8590fd8844b2f487",
+  "occurred_at": "2026-03-03T01:07:00Z",
+  "ingested_at": "2026-03-03T01:07:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 15,
+  "transaction_id": 9006,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14620,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0016",
+  "dedupe_key": "584ae1779b874dffacac06249e2dd227e82db450",
+  "occurred_at": "2026-03-03T01:27:00Z",
+  "ingested_at": "2026-03-03T01:27:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 16,
+  "transaction_id": 9006,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23220,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-02-1-0017",
+  "dedupe_key": "7cca3706b36a9d139f191c4ee1ba517fdae7723c",
+  "occurred_at": "2026-03-03T01:28:00Z",
+  "ingested_at": "2026-03-03T01:28:02Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 1,
+  "seq": 17,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0001",
+  "dedupe_key": "240191f10154aa2939174b0a4295e619eaef8b42",
+  "occurred_at": "2026-03-03T00:10:00Z",
+  "ingested_at": "2026-03-03T00:10:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 1,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0002",
+  "dedupe_key": "10b13878c8feed32ba354720daf1d9251027aed3",
+  "occurred_at": "2026-03-03T00:10:41Z",
+  "ingested_at": "2026-03-03T00:10:44Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 2,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0003",
+  "dedupe_key": "ef8ae81406200eb6cc46220a33e04e400a8313d8",
+  "occurred_at": "2026-03-03T00:10:55Z",
+  "ingested_at": "2026-03-03T00:10:58Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 3,
+  "transaction_id": 9007,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "meterStart": 1830
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0004",
+  "dedupe_key": "9ba2629a3311659ded5a8fa9fa912a7432b1bffa",
+  "occurred_at": "2026-03-03T00:15:00Z",
+  "ingested_at": "2026-03-03T00:15:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 4,
+  "transaction_id": 9007,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6030,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0005",
+  "dedupe_key": "382567d57d0cd364620562e8357660a9110eabb2",
+  "occurred_at": "2026-03-03T00:25:00Z",
+  "ingested_at": "2026-03-03T00:25:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 5,
+  "transaction_id": 9007,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14630,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0006",
+  "dedupe_key": "70eeab2ea13f4a93ebb6788d1c4e75acfcfd9706",
+  "occurred_at": "2026-03-03T00:45:00Z",
+  "ingested_at": "2026-03-03T00:45:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 6,
+  "transaction_id": 9007,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23230,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0007",
+  "dedupe_key": "6df3f8ffd308f3032e555c92d486b4bbef837316",
+  "occurred_at": "2026-03-03T00:46:00Z",
+  "ingested_at": "2026-03-03T00:46:03Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 7,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0011",
+  "dedupe_key": "a96cff5664b3b83e988d11c41365f3523a90b43d",
+  "occurred_at": "2026-03-03T00:57:00Z",
+  "ingested_at": "2026-03-03T00:57:04Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 11,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0012",
+  "dedupe_key": "4500c19f6d158b1f2aa051edb1ffe8a9c0e8da2c",
+  "occurred_at": "2026-03-03T00:57:42Z",
+  "ingested_at": "2026-03-03T00:57:46Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 12,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0013",
+  "dedupe_key": "59b6c147cd5a26110cefc1eca2555dd8402a5560",
+  "occurred_at": "2026-03-03T00:57:55Z",
+  "ingested_at": "2026-03-03T00:57:59Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 13,
+  "transaction_id": 9008,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "meterStart": 1840
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0014",
+  "dedupe_key": "61bee86fbf9f1ff04481d210f20176bbef24919a",
+  "occurred_at": "2026-03-03T01:02:00Z",
+  "ingested_at": "2026-03-03T01:02:04Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 14,
+  "transaction_id": 9008,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6040,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0015",
+  "dedupe_key": "92206cf03d1794ce621166a6cc4f827bbfb39dd7",
+  "occurred_at": "2026-03-03T01:12:00Z",
+  "ingested_at": "2026-03-03T01:12:04Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 15,
+  "transaction_id": 9008,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14640,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0016",
+  "dedupe_key": "977efdcd4d84ef176f09ca754e58cca57f6e80f7",
+  "occurred_at": "2026-03-03T01:32:00Z",
+  "ingested_at": "2026-03-03T01:32:04Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 16,
+  "transaction_id": 9008,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23240,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-02-2-0017",
+  "dedupe_key": "70731a7147de507591803a113e622bdc3fae912b",
+  "occurred_at": "2026-03-03T01:33:00Z",
+  "ingested_at": "2026-03-03T01:33:04Z",
+  "site_id": "SITE-NTH-01",
+  "charger_id": "CHG-02",
+  "connector_id": 2,
+  "seq": 17,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0001",
+  "dedupe_key": "d92a6cd2b35d634bb6cb319a0a1d53cf4186f687",
+  "occurred_at": "2026-03-03T01:05:00Z",
+  "ingested_at": "2026-03-03T01:05:05Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 1,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0002",
+  "dedupe_key": "28f15d2364feb2c912fa91a45c6d78b915c694db",
+  "occurred_at": "2026-03-03T01:05:43Z",
+  "ingested_at": "2026-03-03T01:05:48Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 2,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:03",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0003",
+  "dedupe_key": "1ec1e5cda73759c5aea33253dcde9e98d199b0a0",
+  "occurred_at": "2026-03-03T01:05:55Z",
+  "ingested_at": "2026-03-03T01:06:00Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 3,
+  "transaction_id": 9009,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:03",
+  "payload": {
+   "meterStart": 1850
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0004",
+  "dedupe_key": "7b839f21771a1dec11f40715bd166786676d2159",
+  "occurred_at": "2026-03-03T01:10:00Z",
+  "ingested_at": "2026-03-03T01:10:05Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 4,
+  "transaction_id": 9009,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6050,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0005",
+  "dedupe_key": "76ed2c429269e8ec90b7cfc77129b8fd1a3a8db4",
+  "occurred_at": "2026-03-03T01:20:00Z",
+  "ingested_at": "2026-03-03T01:20:05Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 5,
+  "transaction_id": 9009,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14650,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0006",
+  "dedupe_key": "9e524ea5bc4e27ff5af5dffd935d7782be94b388",
+  "occurred_at": "2026-03-03T01:40:00Z",
+  "ingested_at": "2026-03-03T01:40:05Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 6,
+  "transaction_id": 9009,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23250,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0007",
+  "dedupe_key": "fed8a4d5daad235ea44a7c66155968b6e0e0c0fc",
+  "occurred_at": "2026-03-03T01:41:00Z",
+  "ingested_at": "2026-03-03T01:41:05Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 7,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0011",
+  "dedupe_key": "9748f48d14690304d5acc5810bca57e65cfac9ab",
+  "occurred_at": "2026-03-03T01:52:00Z",
+  "ingested_at": "2026-03-03T01:52:01Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 11,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0012",
+  "dedupe_key": "4aadfbf18ebd5a3920614ada1d1e8c1cdf5de063",
+  "occurred_at": "2026-03-03T01:52:39Z",
+  "ingested_at": "2026-03-03T01:52:40Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 12,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0013",
+  "dedupe_key": "aaeb594f09ddabfdde7d2ca86e4d6b0d6f2ac5c0",
+  "occurred_at": "2026-03-03T01:52:55Z",
+  "ingested_at": "2026-03-03T01:52:56Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 13,
+  "transaction_id": 9010,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "meterStart": 1860
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0014",
+  "dedupe_key": "9d3e16cae181aec1341ad0c7d6208bcd0d6c2dd8",
+  "occurred_at": "2026-03-03T01:57:00Z",
+  "ingested_at": "2026-03-03T01:57:01Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 14,
+  "transaction_id": 9010,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6060,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0015",
+  "dedupe_key": "7bd624f8323b8d27f6a7c5d490be8a9b768c76be",
+  "occurred_at": "2026-03-03T02:07:00Z",
+  "ingested_at": "2026-03-03T02:07:01Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 15,
+  "transaction_id": 9010,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14660,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0016",
+  "dedupe_key": "c71790b0cf0fb0e52189593c3c4974812b734cb9",
+  "occurred_at": "2026-03-03T02:27:00Z",
+  "ingested_at": "2026-03-03T02:27:01Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 16,
+  "transaction_id": 9010,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23260,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-03-1-0017",
+  "dedupe_key": "7c969c119ec597f6e8a300cc0e6dbef6dd48546e",
+  "occurred_at": "2026-03-03T02:28:00Z",
+  "ingested_at": "2026-03-03T02:28:01Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 1,
+  "seq": 17,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0001",
+  "dedupe_key": "b7666c12708265c6c4a1b0bf93b1d6aa1f07aae7",
+  "occurred_at": "2026-03-03T01:10:00Z",
+  "ingested_at": "2026-03-03T01:10:02Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 1,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0002",
+  "dedupe_key": "71bf6d846b0770991b2f6dd5c0e14bfc485c2253",
+  "occurred_at": "2026-03-03T01:10:40Z",
+  "ingested_at": "2026-03-03T01:10:42Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 2,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0003",
+  "dedupe_key": "a17ec97c73a3ac33d27056c807fae3b3750013c9",
+  "occurred_at": "2026-03-03T01:10:55Z",
+  "ingested_at": "2026-03-03T01:10:57Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 3,
+  "transaction_id": 9011,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:01",
+  "payload": {
+   "meterStart": 1870
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0004",
+  "dedupe_key": "6100ba81bacd8747b8351d9886d557469a3cd4ec",
+  "occurred_at": "2026-03-03T01:15:00Z",
+  "ingested_at": "2026-03-03T01:15:02Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 4,
+  "transaction_id": 9011,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6070,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0005",
+  "dedupe_key": "ba84487f6a342c3728ca6a8502a382c6b9e899be",
+  "occurred_at": "2026-03-03T01:25:00Z",
+  "ingested_at": "2026-03-03T01:25:02Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 5,
+  "transaction_id": 9011,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14670,
+   "power_w": 11000,
+   "soc": 63
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0006",
+  "dedupe_key": "a8b16543e1ede3ef309d4833efa34287172586dd",
+  "occurred_at": "2026-03-03T01:45:00Z",
+  "ingested_at": "2026-03-03T01:45:02Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 6,
+  "transaction_id": 9011,
+  "type": "TransactionEnded",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "meterStop": 23270,
+   "reason": "Local"
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0007",
+  "dedupe_key": "b14cd43787d6a430fc4be09f602cd1d742546968",
+  "occurred_at": "2026-03-03T01:46:00Z",
+  "ingested_at": "2026-03-03T01:46:02Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 7,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Available",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0011",
+  "dedupe_key": "f40630239b1305155e3543546a5cf3bdf02cd17e",
+  "occurred_at": "2026-03-03T01:57:00Z",
+  "ingested_at": "2026-03-03T01:57:03Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 11,
+  "transaction_id": null,
+  "type": "StatusNotification",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "status": "Occupied",
+   "errorCode": "NoError"
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0012",
+  "dedupe_key": "d55e7b1435df7f0170cc38f41db72357fdc254ba",
+  "occurred_at": "2026-03-03T01:57:41Z",
+  "ingested_at": "2026-03-03T01:57:44Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 12,
+  "transaction_id": null,
+  "type": "Authorize",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "status": "Accepted"
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0013",
+  "dedupe_key": "6d85dfe477930c2512e214476a6a550c8f974cca",
+  "occurred_at": "2026-03-03T01:57:55Z",
+  "ingested_at": "2026-03-03T01:57:58Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 13,
+  "transaction_id": 9012,
+  "type": "TransactionStarted",
+  "id_token": null,
+  "ev_mac": "02:00:5e:10:00:02",
+  "payload": {
+   "meterStart": 1880
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0014",
+  "dedupe_key": "727cb7c189deecfd86d577280dc4c182c9dc4f67",
+  "occurred_at": "2026-03-03T02:02:00Z",
+  "ingested_at": "2026-03-03T02:02:03Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 14,
+  "transaction_id": 9012,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 6080,
+   "power_w": 11000,
+   "soc": 41
+  }
+ },
+ {
+  "event_id": "CHG-03-2-0015",
+  "dedupe_key": "0de5a4a333d52a1105d9b3833c7677a562926c91",
+  "occurred_at": "2026-03-03T02:12:00Z",
+  "ingested_at": "2026-03-03T02:12:03Z",
+  "site_id": "SITE-NTH-02",
+  "charger_id": "CHG-03",
+  "connector_id": 2,
+  "seq": 15,
+  "transaction_id": 9012,
+  "type": "MeterValues",
+  "id_token": null,
+  "ev_mac": null,
+  "payload": {
+   "energy_wh": 14680,
+   "power_w": 11000,
+   "soc": 63
+  }
+ }
+]

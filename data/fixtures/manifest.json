@@ -1,0 +1,93 @@
+{
+ "operator": "Harbour Watt (fictional)",
+ "synthetic": true,
+ "seed": 20260101,
+ "generated_by": "tools/gen_fixtures.py",
+ "counts": {
+  "facts": 82,
+  "deliveries": 86,
+  "sessions": 12,
+  "connectors": 6
+ },
+ "defects": {
+  "duplicate_deliveries": [
+   {
+    "original": "CHG-01-1-0001",
+    "duplicate": "CHG-01-1-0001-retry1",
+    "dedupe_key": "d0ed62d175a5e83fc195f6c2442b342c221ce936"
+   },
+   {
+    "original": "CHG-01-1-0002",
+    "duplicate": "CHG-01-1-0002-retry2",
+    "dedupe_key": "cd80ac1c57d63e110f798a14ed10ca04d5485d35"
+   },
+   {
+    "original": "CHG-01-1-0006",
+    "duplicate": "CHG-01-1-0006-retry3",
+    "dedupe_key": "37bc571ddf83b4e71f8311f517e40046ea9dbce0"
+   },
+   {
+    "original": "CHG-02-1-0014",
+    "duplicate": "CHG-02-1-0014-retry4",
+    "dedupe_key": "3cc950481f899aa9e7265f2b9301155804309643"
+   }
+  ],
+  "out_of_order_swaps": [
+   {
+    "charger_id": "CHG-01",
+    "connector_id": 1,
+    "swapped": [
+     "CHG-01-1-0004",
+     "CHG-01-1-0005"
+    ]
+   },
+   {
+    "charger_id": "CHG-01",
+    "connector_id": 2,
+    "swapped": [
+     "CHG-01-2-0004",
+     "CHG-01-2-0005"
+    ]
+   },
+   {
+    "charger_id": "CHG-02",
+    "connector_id": 1,
+    "swapped": [
+     "CHG-02-1-0004",
+     "CHG-02-1-0005"
+    ]
+   }
+  ],
+  "ambiguous_auto_charge": [
+   {
+    "site_id": "SITE-NTH-01",
+    "vehicle_mac": "02:00:5e:10:00:02",
+    "connectors": [
+     {
+      "charger_id": "CHG-01",
+      "connector_id": 1,
+      "plugged_at": "2026-03-02T22:05:00Z"
+     },
+     {
+      "charger_id": "CHG-01",
+      "connector_id": 2,
+      "plugged_at": "2026-03-02T22:05:41Z"
+     }
+    ],
+    "window_seconds": 41
+   }
+  ],
+  "late_authorize": {
+   "transaction_id": 9001,
+   "charger_id": "CHG-01",
+   "connector_id": 1,
+   "authorize_after_start": true
+  },
+  "incomplete_session": {
+   "transaction_id": 9012,
+   "charger_id": "CHG-03",
+   "connector_id": 2,
+   "missing": "TransactionEnded"
+  }
+ }
+}
