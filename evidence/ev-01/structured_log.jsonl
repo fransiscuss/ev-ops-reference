@@ -1,0 +1,4 @@
+{"action": "committed", "actor": "facade", "at": "2026-03-02T08:00:00.000Z", "detail": "key=prop-1f88d3c05ae2 fp=f12e6545f793a4e7", "seq": 1, "subject": "WO-5DE53982"}
+{"action": "delivered", "actor": "dispatcher", "at": "2026-03-02T08:00:00.004Z", "detail": "attempt=1 outbox=OUT-WO-5DE53982", "seq": 2, "subject": "WO-5DE53982"}
+{"action": "response_lost", "actor": "network", "at": "2026-03-02T08:00:00.004Z", "detail": "status=accepted delivery_state=delivered", "seq": 3, "subject": "WO-5DE53982"}
+{"action": "replay", "actor": "facade", "at": "2026-03-02T08:00:12.004Z", "detail": "key=prop-1f88d3c05ae2 state=delivered", "seq": 4, "subject": "WO-5DE53982"}

@@ -1,0 +1,251 @@
+[
+  {
+    "id": "S1",
+    "injected": "Same proposal delivered 3 times, same idempotency key, identical body",
+    "receipts": [
+      {
+        "http_status": 202,
+        "status": "accepted",
+        "ticket_id": "WO-87C0AFC3",
+        "delivery_state": "delivered",
+        "attempts": 1,
+        "replayed": false,
+        "note": ""
+      },
+      {
+        "http_status": 200,
+        "status": "replayed",
+        "ticket_id": "WO-87C0AFC3",
+        "delivery_state": "delivered",
+        "attempts": 1,
+        "replayed": true,
+        "note": ""
+      },
+      {
+        "http_status": 200,
+        "status": "replayed",
+        "ticket_id": "WO-87C0AFC3",
+        "delivery_state": "delivered",
+        "attempts": 1,
+        "replayed": true,
+        "note": ""
+      }
+    ],
+    "counts": {
+      "records_for_key": 1,
+      "records_total": 1,
+      "outbox_rows": 1,
+      "sink_tickets": 1,
+      "sink_calls": 1,
+      "sink_applies": 1
+    },
+    "final_state": "delivered",
+    "verdict": "one record, one sink ticket; 2 replays that did not call the sink"
+  },
+  {
+    "id": "S2",
+    "injected": "Commit and sink accept succeed, response never reaches the caller",
+    "first_attempt_receipt": {
+      "http_status": 202,
+      "status": "accepted",
+      "ticket_id": "WO-5DE53982",
+      "delivery_state": "delivered",
+      "attempts": 1,
+      "replayed": false,
+      "note": ""
+    },
+    "retry_receipt": {
+      "http_status": 200,
+      "status": "replayed",
+      "ticket_id": "WO-5DE53982",
+      "delivery_state": "delivered",
+      "attempts": 1,
+      "replayed": true,
+      "note": ""
+    },
+    "counts": {
+      "records_for_key": 1,
+      "records_total": 1,
+      "outbox_rows": 1,
+      "sink_tickets": 1,
+      "sink_calls": 1,
+      "sink_applies": 1
+    },
+    "final_state": "delivered",
+    "verdict": "retry reused the committed record; no second sink call"
+  },
+  {
+    "id": "S3",
+    "injected": "Sink applies the ticket, then the acknowledgement is lost (first call only)",
+    "receipt": {
+      "http_status": 202,
+      "status": "accepted",
+      "ticket_id": "WO-FDB1AF3D",
+      "delivery_state": "delivered",
+      "attempts": 2,
+      "replayed": false,
+      "note": ""
+    },
+    "counts": {
+      "records_for_key": 1,
+      "records_total": 1,
+      "outbox_rows": 1,
+      "sink_tickets": 1,
+      "sink_calls": 2,
+      "sink_applies": 1
+    },
+    "final_state": "delivered",
+    "verdict": "delivered after 2 calls; applied once because the sink dedupes on outbox id"
+  },
+  {
+    "id": "S4",
+    "injected": "Downstream connector refuses the first 3 calls, then recovers",
+    "receipt": {
+      "http_status": 202,
+      "status": "accepted",
+      "ticket_id": "WO-96061F78",
+      "delivery_state": "delivered",
+      "attempts": 4,
+      "replayed": false,
+      "note": ""
+    },
+    "counts": {
+      "records_for_key": 1,
+      "records_total": 1,
+      "outbox_rows": 1,
+      "sink_tickets": 1,
+      "sink_calls": 4,
+      "sink_applies": 1
+    },
+    "final_state": "delivered",
+    "verdict": "delivered on attempt 4 of a 5-attempt budget"
+  },
+  {
+    "id": "S5",
+    "injected": "Sink applies every call but never acknowledges; dispatch budget is 3",
+    "receipt": {
+      "http_status": 202,
+      "status": "accepted",
+      "ticket_id": "WO-87C0AFC3",
+      "delivery_state": "dead_lettered",
+      "attempts": 3,
+      "replayed": false,
+      "note": ""
+    },
+    "counts_before_reconcile": {
+      "records_for_key": 1,
+      "records_total": 1,
+      "outbox_rows": 1,
+      "sink_tickets": 1,
+      "sink_calls": 3,
+      "sink_applies": 1
+    },
+    "reconcile": [
+      {
+        "ticket_id": "WO-87C0AFC3",
+        "action": "settled_from_sink",
+        "sink_calls": 0,
+        "attempts": 3
+      }
+    ],
+    "counts_after_reconcile": {
+      "records_for_key": 1,
+      "records_total": 1,
+      "outbox_rows": 1,
+      "sink_tickets": 1,
+      "sink_calls": 3,
+      "sink_applies": 1
+    },
+    "final_state": "delivered",
+    "verdict": "dead-lettered record settled by reading the sink, with no extra sink write"
+  },
+  {
+    "id": "S6",
+    "injected": "Same key reused with a different body",
+    "observed": "idempotency key prop-9c41e7a2b6d0 already used by WO-87C0AFC3 with a different payload",
+    "counts": {
+      "records_for_key": 1,
+      "records_total": 1,
+      "outbox_rows": 1,
+      "sink_tickets": 1,
+      "sink_calls": 1,
+      "sink_applies": 1
+    },
+    "final_state": "first record delivered; second submission refused",
+    "verdict": "refused with a conflict; the first record stands untouched"
+  },
+  {
+    "id": "S7",
+    "injected": "Three invalid proposals",
+    "refusals": [
+      {
+        "case": "unknown connector",
+        "code": "unknown_connector",
+        "detail": "connector 7 not at SITE-NTH-01"
+      },
+      {
+        "case": "agent sets a ledger field",
+        "code": "forbidden_field",
+        "detail": "agent may not set ['billing_ledger']; the ledger owns that state"
+      },
+      {
+        "case": "malformed idempotency key",
+        "code": "bad_idempotency_key",
+        "detail": "idempotency_key must be 16-64 chars of [A-Za-z0-9_-]"
+      }
+    ],
+    "counts": {
+      "records_for_key": 0,
+      "records_total": 0,
+      "outbox_rows": 0,
+      "sink_tickets": 0,
+      "sink_calls": 0,
+      "sink_applies": 0
+    },
+    "final_state": "no rows written",
+    "verdict": "every refusal left zero records, zero outbox rows, zero sink calls"
+  },
+  {
+    "id": "C1",
+    "injected": "Control: the same 3 deliveries with idempotency enforcement switched off",
+    "receipts": [
+      {
+        "http_status": 202,
+        "status": "accepted",
+        "ticket_id": "WO-EA28391B",
+        "delivery_state": "delivered",
+        "attempts": 1,
+        "replayed": false,
+        "note": ""
+      },
+      {
+        "http_status": 202,
+        "status": "accepted",
+        "ticket_id": "WO-DB412486",
+        "delivery_state": "delivered",
+        "attempts": 1,
+        "replayed": false,
+        "note": ""
+      },
+      {
+        "http_status": 202,
+        "status": "accepted",
+        "ticket_id": "WO-02242043",
+        "delivery_state": "delivered",
+        "attempts": 1,
+        "replayed": false,
+        "note": ""
+      }
+    ],
+    "counts": {
+      "records_for_key": 3,
+      "records_total": 3,
+      "outbox_rows": 3,
+      "sink_tickets": 3,
+      "sink_calls": 3,
+      "sink_applies": 3
+    },
+    "final_state": "3 records, 3 tickets",
+    "verdict": "three records and three sink tickets \u2014 the shape of the original bug"
+  }
+]

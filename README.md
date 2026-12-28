@@ -16,34 +16,38 @@ can point at code, a test that fails on purpose, and a captured output instead o
 
 | # | Article | Module | Status |
 |---|---------|--------|--------|
-| 1 | An Integration Architect Does Not Let the Agent Own the Write (update to existing post) | `agent_write/` | planned, week 1-2 |
-| 2 | Matching AutoCharge to the Correct Connector | `autocharge/` | planned, week 3-4 |
-| 3 | Handling Duplicate and Out-of-Order EV Events | `event_pipeline/` | planned, week 5-6 |
-| 4 | Building a Read-Only EV Diagnostics Assistant | `diagnostics_assistant/` | planned, week 7-8 |
-| 5 | Evaluating AI Agents in Production (extension of existing post) | `evals/` | planned, week 9-10 |
-| 6 | Taking an AI Assistant from Prototype to Operable Service | `service/` | planned, week 11-12 |
+| 1 | An Integration Architect Does Not Let the Agent Own the Write (update to existing post) | `agent_write/` | built 2026-12-28; evidence in `evidence/ev-01/` |
+| 2 | Matching AutoCharge to the Correct Connector | `autocharge/` | planned, weeks 3-4 |
+| 3 | Handling Duplicate and Out-of-Order EV Events | `event_pipeline/` | planned, weeks 5-6 |
+| 4 | Building a Read-Only EV Diagnostics Assistant | `diagnostics_assistant/` | planned, weeks 7-8 |
+| 5 | Evaluating AI Agents in Production (extension of existing post) | `evals/` | planned, weeks 9-10 |
+| 6 | Taking an AI Assistant from Prototype to Operable Service | `service/` | planned, weeks 11-12 |
 
-Present today: the event model, the synthetic fixture generator and its tests. Modules are added in
-the build week named above. Nothing in this table claims work that is not committed.
+Present today: the event model, the synthetic fixture generator and its tests, and the agent-write
+path with its failure-injection evidence. Modules are added in the build week named above. Nothing in
+this table claims work that is not committed.
 
 ## Layout
 
 ```
-docs/EVENT-MODEL.md      canonical event envelope + session state machine
-docs/SERIES.md           what each article must demonstrate
-tools/gen_fixtures.py    deterministic synthetic event generator
-data/fixtures/           generated output (regenerate, do not hand-edit)
-tests/                   checks that the fixtures actually contain the nasty cases
+agent_write/             agent-write service: validation, idempotent commit, outbox, recovery
+docs/research/ev-01.md     build notes: what was built, what broke, what the draft may claim
+evidence/ev-01/          captured scenario output (regenerate with the tool below)
+tools/gen_fixtures.py    synthetic OCPP-like event fixture generator
+tools/run_agent_write_scenarios.py  injected-failure runs for article 1
 ```
 
 ## Run it
 
 ```bash
-python3 tools/gen_fixtures.py --out data/fixtures
-python3 -m pytest tests -q        # or: python3 tests/test_fixtures.py
+python3 tools/gen_fixtures.py --out data/fixtures      # deterministic, regenerates data/events*.json
+python3 tests/test_fixtures.py                         # fixture invariants
+python3 tests/test_agent_write.py                      # agent-write failure cases (10)
+python3 tools/run_agent_write_scenarios.py --out evidence/ev-01
 ```
 
-No dependencies beyond the Python 3 standard library for the generator.
+Both test files also work under pytest if it is installed. No dependencies beyond the Python 3
+standard library.
 
 ## Design rules
 
